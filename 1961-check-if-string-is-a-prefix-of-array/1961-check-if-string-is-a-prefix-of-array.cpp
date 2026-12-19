@@ -7,7 +7,7 @@ public:
        {
         for(char ch : x)
         {
-            if(ch == s[i])
+            if( i <n && ch == s[i])
             {
                 i++;
             }
